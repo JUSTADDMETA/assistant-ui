@@ -1,5 +1,11 @@
 # @assistant-ui/generative-ui
 
+## 0.0.2
+
+### Patch Changes
+
+- [#9180](https://github.com/assistant-ui/assistant-ui/pull/9180) [`4ec2945`](https://github.com/assistant-ui/assistant-ui/commit/4ec2945e53f67f01b35dc0395df1f91c0b9f5cf4) - fix(generative-ui): prefix console warnings with the package's own name instead of `@assistant-ui/react-generative-ui` ([@okisdev](https://github.com/okisdev))
+
 ## 0.0.1
 
 ### Patch Changes

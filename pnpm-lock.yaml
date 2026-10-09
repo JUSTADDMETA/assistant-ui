@@ -4871,7 +4871,7 @@ importers:
         specifier: ^0.3.25
         version: link:../core
       '@assistant-ui/generative-ui':
-        specifier: ^0.0.1
+        specifier: ^0.0.2
         version: link:../generative-ui
       '@assistant-ui/store':
         specifier: ^0.3.18
@@ -4917,7 +4917,7 @@ importers:
         specifier: ^0.3.25
         version: link:../core
       '@assistant-ui/generative-ui':
-        specifier: ^0.0.1
+        specifier: ^0.0.2
         version: link:../generative-ui
       '@assistant-ui/store':
         specifier: ^0.3.18
@@ -5095,7 +5095,7 @@ importers:
   packages/react-generative-ui:
     dependencies:
       '@assistant-ui/generative-ui':
-        specifier: ^0.0.1
+        specifier: ^0.0.2
         version: link:../generative-ui
     devDependencies:
       '@assistant-ui/react':

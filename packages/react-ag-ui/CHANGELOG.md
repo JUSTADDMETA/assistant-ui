@@ -1,5 +1,12 @@
 # @assistant-ui/react-ag-ui
 
+## 0.0.67
+
+### Patch Changes
+
+- Updated dependencies [[`4ec2945`](https://github.com/assistant-ui/assistant-ui/commit/4ec2945e53f67f01b35dc0395df1f91c0b9f5cf4)]:
+  - @assistant-ui/generative-ui@0.0.2
+
 ## 0.0.66
 
 ### Patch Changes
